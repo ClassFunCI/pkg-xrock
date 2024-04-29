@@ -3,18 +3,18 @@
 
 pkgname=xrock
 pkgver=1.0.4.r5.gbb62b28
-pkgrel=11
+pkgrel=12
 epoch=
 pkgdesc="The low level tools for rockchip SOC with maskrom and loader mode support."
 arch=(x86_64 aarch64 armv7 riscv64)
-url="https://gitea.classfun.cn:4443/mirrors/xrock"
+url="https://github.com/xboot/xrock"
 license=('MIT')
 depends=('libusb')
 makedepends=('git' 'gcc')
 optdepends=()
 provides=(${pkgname%-git})
 conflicts=(${pkgname%-git})
-source=("${pkgname%-git}::git+${url}.git")
+source=("${pkgname%-git}::git+https://gitea.classfun.cn:4443/mirrors/xrock.git")
 sha256sums=('SKIP')
 
 pkgver(){
